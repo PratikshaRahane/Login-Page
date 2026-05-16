@@ -1,0 +1,152 @@
+body {
+    background-color: black;
+}
+
+.main {
+    background-color: rgb(122, 94, 224);
+    height: 520px;
+    width: 950px;
+    margin-left: 220px;
+    margin-top: 120px;
+    border-radius: 6px;
+}
+
+.box {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.root {
+    background-color: white;
+    height: 400px;
+    width: 350px;
+    margin-top: 60px;
+    border-radius: 6px;
+}
+
+.b1 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    margin-top: 20px;
+    font-size: 40px
+}
+
+.f1 {
+    color: white;
+    font-size: 60px;
+    margin-top: 150px;
+}
+
+.login {
+    /* color: white; */
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.d2 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.b2 {
+    height: 40px;
+    width: 120px;
+    background-color: rgb(236, 230, 230);
+    border: 1px solid rgb(209, 204, 204);
+    border-radius: 6px;
+}
+
+.g1 {
+    font-size: 20px;
+    margin-left: -20px;
+}
+
+.or {
+    text-align: center;
+}
+
+.d3 {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+.h11 {
+    width: 110px;
+}
+
+.h22 {
+    width: 110px;
+}
+
+.input1 {
+    width: 240px;
+    height: 34px;
+    margin-left: 30px;
+    margin-top: 18px;
+    padding-left: 40px;
+    color: rgb(122 94 224 / 91%);
+}
+
+.input2 {
+    width: 240px;
+    height: 34px;
+    margin-left: 30px;
+    margin-top: 18px;
+    padding-left: 40px;
+    color: rgb(122 94 224 / 91%);
+}
+
+.e1 {
+    margin-left: -277px;
+    font-size: 19px;
+    text-align: center;
+    color: rgb(122 94 224 / 91%);
+}
+
+.e2 {
+    margin-left: -277px;
+    font-size: 19px;
+    text-align: center;
+    color: rgb(122 94 224 / 91%);
+}
+
+.e3 {
+    margin-left: 228px;
+    font-size: 19px;
+    text-align: center;
+    color: rgb(122 94 224 / 91%);
+}
+
+.d5 {
+    display: flex;
+}
+
+.fp1 {
+    color: rgb(122 94 224 / 91%);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 32px;
+}
+
+.but1 {
+    background-color: rgb(108, 76, 223);
+    width: 280px;
+    height: 41px;
+    margin-left: 33px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.an1 {
+    text-align: center;
+    margin-top: 11px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.an2 {
+    color: rgb(122 94 224 / 91%);
+    ;
+}
